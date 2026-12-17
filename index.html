@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Безумные Майнкрафтеры — Minecraft SMP | bezymnie.gomc.fun</title>
+  <meta name="description" content="Безумные Майнкрафтеры — Minecraft SMP с PvP, разрешённым грифом, кейсами и аирдропами. Играй на Java и Bedrock.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Безумные Майнкрафтеры — Minecraft SMP">
+  <meta property="og:description" content="Выживание с PvP и разрешённым грифом. Java и Bedrock в одном мире.">
+  <meta property="og:url" content="https://bezymnie.gomc.fun/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      const theme = localStorage.getItem('bm-theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      else if (matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.dataset.theme = 'light';
+    } catch (_) {
+      if (matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#glavnaya">Перейти к содержимому</a>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" shape-rendering="crispEdges">
+  <symbol id="icon-sword" viewBox="0 0 24 24"><path fill="currentColor" d="M19 2h3v6h-3v3h-3v3h-3v3h3v3h-3v-2h-3v3H7v2H2v-5h3v-3h3v-3H5V9h3v3h3V9h3V6h3V3h2z"/><path fill="#fff" opacity=".45" d="M19 3h2v2h-2zm-3 4h3v2h-3zm-3 3h3v2h-3zm-3 3h3v2h-3z"/></symbol>
+  <symbol id="icon-chest" viewBox="0 0 24 24"><path fill="#151922" d="M4 3h16v2h3v16H1V5h3z"/><path fill="currentColor" d="M4 6h16v2h1v4H3V8h1zm-1 8h18v5H3z"/><path fill="#fff" opacity=".33" d="M5 6h14v2H5zm-1 9h2v4H4z"/><path fill="#ffde8b" d="M10 10h4v6h-4z"/><path fill="#754e37" d="M11 12h2v2h-2z"/></symbol>
+  <symbol id="icon-gem" viewBox="0 0 24 24"><path fill="#151922" d="M6 3h12v2h3v4h2v5h-3v3h-3v3h-3v3h-4v-3H7v-3H4v-3H1V9h2V5h3z"/><path fill="currentColor" d="M7 5h10v2h3v4h1v2h-3v3h-3v3h-3v2h-1v-2H8v-3H5v-3H3v-2h2V7h2z"/><path fill="#fff" opacity=".5" d="M8 6h8v2H8zM5 9h14v2H5zm4 3h3v5H9z"/></symbol>
+  <symbol id="icon-block" viewBox="0 0 24 24"><path fill="#151922" d="m12 1 11 5v13l-11 5L1 19V6z"/><path fill="currentColor" d="m12 3 9 4-9 4-9-4zM3 9l8 4v8l-8-3zm10 4 8-4v9l-8 3z"/><path fill="#151922" opacity=".42" d="m13 13 8-4v9l-8 3z"/><path fill="#fff" opacity=".5" d="m12 3 9 4-9 4-9-4z"/></symbol>
+  <symbol id="icon-bread" viewBox="0 0 24 24"><path fill="#211a17" d="M13 2h7v2h2v7h-2v4h-3v3h-4v3H4v-2H2v-6h2v-3h3V7h3V4h3z"/><path fill="currentColor" d="M13 4h6v2h1v4h-2v4h-3v3h-4v2H5v-2H4v-3h2v-3h3V8h3V5h1z"/><path fill="#ffe6a1" d="M14 5h3v3h-3zm-4 4h3v3h-3zm-4 4h3v3H6z"/></symbol>
+  <symbol id="icon-tag" viewBox="0 0 24 24"><path fill="#151922" d="M2 3h12v2h3v3h3v3h3v5h-3v3h-3v3h-5v-3H9v-3H6v-3H2z"/><path fill="currentColor" d="M4 5h9v2h3v3h3v3h2v2h-3v3h-3v2h-2v-3h-3v-3H7v-3H4z"/><path fill="#151922" d="M6 7h4v4H6z"/></symbol>
+  <symbol id="icon-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M8 8h12v12H8zM16 5V4H4v12h1"/></symbol>
+  <symbol id="icon-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="m2 10 20-8-4 19-6-5-3 3-1-6zm7 2 1 4 7-9z"/></symbol>
+</svg>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#glavnaya"><img src="assets/logo.svg" alt="" width="42" height="42"><span>Безумные<br>Майнкрафтеры</span></a>
+    <nav id="navigation" aria-label="Разделы сайта">
+      <a href="#glavnaya" aria-current="location">Главная</a><a href="#kak-zayti">Как зайти</a><a href="#pravila">Правила</a><a href="#keysy">Кейсы</a><a href="#gaidy">Гайды</a><a href="#voice">Голос</a><a href="#faq">Вопросы</a><a href="#kontakty">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="theme" type="button" aria-label="Переключить тему"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 8h8v8H8zM11 2h2v4h-2zm0 16h2v4h-2zM2 11h4v2H2zm16 0h4v2h-4zM4 4h3v3H4zm13 0h3v3h-3zm0 13h3v3h-3zM4 17h3v3H4z"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h6v2h-3v9h3v2h8v3h-3v2H8v-2H5v-3H3V8h2V5h2z"/></svg></button>
+      <button class="icon-button menu-toggle" type="button" id="menu-toggle" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v2H3zm0 6h18v2H3zm0 6h18v2H3z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="glavnaya" class="hero" aria-labelledby="main-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="square"></span> Minecraft SMP <span class="dot-separator">/</span> Java + Bedrock</p>
+        <h1 id="main-title">Безумные<br><span>Майнкрафтеры</span></h1>
+        <p class="hero-intro">Выживание с PvP и разрешённым грифом. Прячь базу, собирай союзников и первым добирайся до аирдропа.</p>
+        <div class="hero-actions">
+          <button class="button primary" type="button" data-copy="bezymnie.gomc.fun"><svg aria-hidden="true"><use href="#icon-sword"/></svg>Играть сейчас</button>
+          <a class="button" href="#kak-zayti">Как зайти <span aria-hidden="true">↘</span></a>
+        </div>
+        <button class="host-copy" type="button" data-copy="bezymnie.gomc.fun" aria-label="Копировать IP bezymnie.gomc.fun"><svg aria-hidden="true"><use href="#icon-copy"/></svg><code>bezymnie.gomc.fun</code></button>
+      </div>
+      <div class="hero-right">
+        <figure class="world" data-screenshot="" aria-label="Пиксельный спавн-остров с деревом, сундуком и алмазным мечом">
+          <div class="world-layer">
+            <img class="island" src="assets/island.svg" alt="" width="360" height="264" fetchpriority="high">
+            <img class="world-screenshot" alt="" hidden>
+            <svg class="float-block block-a" aria-hidden="true"><use href="#icon-block"/></svg><svg class="float-block block-b" aria-hidden="true"><use href="#icon-block"/></svg><svg class="float-block block-c" aria-hidden="true"><use href="#icon-gem"/></svg>
+            <i class="spark spark-a"></i><i class="spark spark-b"></i><i class="spark spark-c"></i><i class="spark spark-d"></i><i class="spark spark-e"></i>
+          </div>
+          <figcaption><span>◆</span> Спавн БМ</figcaption>
+        </figure>
+        <div class="server-status" id="server-status" data-state="unknown" role="status">
+          <span class="status-label"><i></i><span id="server-state">Проверяем сервер…</span></span>
+          <span class="status-count">Онлайн: <strong id="server-count">—</strong> / 30</span>
+        </div>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Безумные Майнкрафтеры <b>◆</b> /rtp <b>◆</b> /skills <b>◆</b> /reward <b>◆</b> /cc <b>◆</b> Java + Bedrock <b>◆</b> </span><span>Безумные Майнкрафтеры <b>◆</b> /rtp <b>◆</b> /skills <b>◆</b> /reward <b>◆</b> /cc <b>◆</b> Java + Bedrock <b>◆</b> </span></div></div>
+    <div class="wrap highlights">
+      <article class="panel highlight reveal"><svg class="feature-icon amber" aria-hidden="true"><use href="#icon-sword"/></svg><div><h2>Гриф и PvP</h2><p>Защищай своё и забирай чужое. За честной игрой следит GrimAC.</p></div></article>
+      <article class="panel highlight reveal"><svg class="feature-icon mint" aria-hidden="true"><use href="#icon-chest"/></svg><div><h2>Кейсы и аирдропы</h2><p>Лови дропы с ценностями и открывай четыре кейса на спавне.</p></div></article>
+      <article class="panel highlight reveal"><svg class="feature-icon cyan" aria-hidden="true"><use href="#icon-gem"/></svg><div><h2>Сезоны и развитие</h2><p>Прокачивай навыки, выполняй цели недели и забирай ежедневные награды.</p></div></article>
+    </div>
+    <div class="wrap home-links"><a class="mini-cases" href="#keysy"><svg aria-hidden="true"><use href="#icon-bread"/></svg><svg aria-hidden="true"><use href="#icon-chest"/></svg><svg aria-hidden="true"><use href="#icon-block"/></svg><svg aria-hidden="true"><use href="#icon-chest"/></svg>Смотреть кейсы <span aria-hidden="true">↘</span></a><a href="https://t.me/bm_news24" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-telegram"/></svg> Новости в Telegram <span aria-hidden="true">↗</span></a></div>
+  </section>
+
+  <section id="kak-zayti" class="section wrap" aria-labelledby="join-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Подключение</p><h2 id="join-title">Как зайти</h2><p>Java и Bedrock играют в одном мире. Выбирай свою версию.</p></div>
+    <div class="panel connect reveal">
+      <div class="tabs" role="tablist" aria-label="Платформа"><button id="tab-java" type="button" role="tab" aria-selected="true" aria-controls="join-java">Java Edition</button><button id="tab-bedrock" type="button" role="tab" aria-selected="false" aria-controls="join-bedrock" tabindex="-1">Bedrock</button></div>
+      <div class="tab-content" id="join-java" role="tabpanel" aria-labelledby="tab-java">
+        <div><h3>Java Edition · 1.16.5+</h3><ol><li>Открой «Сетевая игра» → «Добавить сервер».</li><li>Вставь <code>bezymnie.gomc.fun</code>. Для явного указания порта используй <code>bezymnie.gomc.fun:25876</code>.</li><li>Сохрани сервер и подключись. Лицензия не обязательна.</li></ol><p>Для общения в игре установи <a href="#voice">Simple Voice Chat</a> под свою версию Java.</p></div>
+        <div class="endpoint"><span>АДРЕС СЕРВЕРА</span><code>bezymnie.gomc.fun</code><span>Порт <b>25876</b></span><button class="button" type="button" data-copy="bezymnie.gomc.fun"><svg aria-hidden="true"><use href="#icon-copy"/></svg>Копировать IP</button><button class="text-button" type="button" data-copy="bezymnie.gomc.fun:25876">Копировать IP с портом</button></div>
+      </div>
+      <div class="tab-content" id="join-bedrock" role="tabpanel" aria-labelledby="tab-bedrock" hidden>
+        <div><h3>Bedrock · 1.21.x через Geyser</h3><ol><li>Открой «Играть» → «Серверы» → «Добавить сервер».</li><li>В поле адреса введи <code>bezymnie.gomc.fun</code>, в поле порта — <code>25703</code>.</li><li>Сохрани и подключись. Вход работает через Geyser + Floodgate.</li></ol><p>На некоторых консолях поле добавления сервера отсутствует в стандартном меню.</p></div>
+        <div class="endpoint"><span>АДРЕС СЕРВЕРА</span><code>bezymnie.gomc.fun</code><span>Порт <b>25703</b></span><button class="button" type="button" data-copy="bezymnie.gomc.fun:25703"><svg aria-hidden="true"><use href="#icon-copy"/></svg>Копировать IP с портом</button><button class="text-button" type="button" data-copy="25703">Копировать только порт</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pravila" class="section wrap" aria-labelledby="rules-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Перед игрой</p><h2 id="rules-title">Правила сервера</h2></div>
+    <ol class="panel rule-list reveal">
+      <li>Гриф разрешён — это часть игры. Прячь базу.</li>
+      <li>Читы запрещены. Античит GrimAC следит, бан без предупреждения.</li>
+      <li>Не выпрашивай предметы, деньги и ранги.</li>
+      <li>Мат — можно. Оскорбления родителей и угрозы в реале — бан.</li>
+      <li>Баги не используй. Нашёл — сообщи админу, получишь награду.</li>
+      <li>Реклама других серверов — бан.</li>
+      <li>В бою 30 секунд нельзя телепортироваться, вышел из игры — умер.</li>
+      <li>Мейсов на сервер максимум 5. Шестой не скрафтить.</li>
+      <li>Новости и анонсы: <a href="https://t.me/bm_news24" target="_blank" rel="noopener noreferrer">@bm_news24</a></li>
+    </ol>
+    <p class="section-note">Дополнительно: без краш-эксплойтов. Полный список в игре командой <code>/pravila</code>.</p>
+  </section>
+
+  <section id="keysy" class="section wrap" aria-labelledby="cases-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Сундуки на спавне</p><h2 id="cases-title">Кейсы и префикс</h2><p>Один ключ — одно открытие. Получи ключ после покупки и открой кейс через <code>/cc</code> или правым кликом на спавне.</p></div>
+    <div class="case-grid" id="case-grid">
+      <article class="panel case-card iron" data-case="starter"><div class="case-art"><svg aria-hidden="true"><use href="#icon-bread"/></svg></div><div class="case-body"><h3>Кейс Бомжа</h3><p>Самый простой кейс для старта, открывается обычным ключом.</p><details class="prizes"><summary>Содержимое кейса</summary><ul><li><b>Хлебушек</b> — 16 хлеба</li><li><b>Уголёк</b> — 32 угля</li><li><b>Железный набор</b> — 16 железа</li><li><b>Монетки</b> — 24 золотых самородка</li><li><b>Изумруды</b> — 4 изумруда</li><li><b>Кирка шахтёра</b> — железная кирка (Эффективность 3, Прочность 2)</li></ul></details><div class="case-actions"><strong class="price">10 ₽</strong><button type="button" class="button primary" data-buy data-price="10">Купить</button></div><button type="button" class="text-button" data-preview>Превью выпадения <span aria-hidden="true">↗</span></button></div></article>
+      <article class="panel case-card ice" data-case="standard"><div class="case-art"><svg aria-hidden="true"><use href="#icon-chest"/></svg></div><div class="case-body"><h3>Стандартный кейс</h3><p>Провизия, ресурсы и зачарованное алмазное снаряжение.</p><details class="prizes"><summary>Содержимое кейса</summary><ul><li><b>Провизия</b> — 64 стейка</li><li><b>Железный склад</b> — 4 железных блока (36 железа)</li><li><b>Золотой блок</b> — 4 золотых блока (36 золота)</li><li><b>Алмазный мешок</b> — 8 алмазов</li><li><b>Алмазный меч</b> — Заострение 4, Прочность 3, Добыча 2</li><li><b>Алмазный нагрудник</b> — Защита 4, Прочность 3</li><li><b>Зачарованная кирка («Кирка Профи»)</b> — Эффективность 5, Удача 3, Прочность 3 (редкий приз)</li></ul></details><div class="case-actions"><strong class="price">30 ₽</strong><button type="button" class="button primary" data-buy data-price="30">Купить</button></div><button type="button" class="text-button" data-preview>Превью выпадения <span aria-hidden="true">↗</span></button></div></article>
+      <article class="panel case-card gold" data-case="gold"><div class="case-art"><svg aria-hidden="true"><use href="#icon-block"/></svg></div><div class="case-body"><h3>Золотой кейс</h3><p>От блоков золота до элитр и Меча Неустрашимых.</p><details class="prizes"><summary>Содержимое кейса</summary><ul><li><b>Золотой скарб</b> — 8 золотых блоков (72 золота)</li><li><b>Алмазный сундук</b> — 4 алмазных блока (36 алмазов)</li><li><b>Незеритовый лом</b> — 4 лома</li><li><b>Алмазный комплект брони</b> — шлем, нагрудник, штаны и ботинки (везде Защита 4, Прочность 3, у ботинок ещё Невесомость 4) · Джекпот</li><li><b>Меч Неустрашимых</b> — незерит, Заострение 5, Прочность 3, Огонь 2 · Имба</li><li><b>Тотем удачи</b> — 2 тотема бессмертия</li><li><b>Элитры</b> — Прочность 3 · Легенда</li><li><b>Бутыли опыта</b> — 16 шт. («прокачай /skills!»)</li></ul></details><div class="case-actions"><strong class="price">50 ₽</strong><button type="button" class="button primary" data-buy data-price="50">Купить</button></div><button type="button" class="text-button" data-preview>Превью выпадения <span aria-hidden="true">↗</span></button></div></article>
+      <article class="panel case-card violet" data-case="special"><div class="case-art"><svg aria-hidden="true"><use href="#icon-chest"/></svg></div><div class="case-body"><h3>Особый кейс</h3><p>Незерит, элитры с Починкой и мифический Меч Палача.</p><details class="prizes"><summary>Содержимое кейса</summary><ul><li><b>Сундук золота</b> — 12 золотых блоков (108 золота)</li><li><b>Алмазный склад</b> — 6 алмазных блоков (54 алмаза)</li><li><b>Незеритовые слитки</b> — 2 слитка</li><li><b>Зачарованные золотые яблоки</b> — 4 шт.</li><li><b>Незеритовый комплект</b> — полный комплект (Защита 4, Прочность 3, шлем + Дыхание 3, ботинки + Невесомость 4 и Глубина 3) · Джекпот</li><li><b>Элитры Зои</b> — Прочность 3, Починка 1 · Легенда</li><li><b>Меч Палача</b> — незерит, Заострение 5, Прочность 3, Огонь 2, Добыча 3, Разящий 3 · Мифик</li></ul></details><div class="case-actions"><strong class="price">100 ₽</strong><button type="button" class="button primary" data-buy data-price="100">Купить</button></div><button type="button" class="text-button" data-preview>Превью выпадения <span aria-hidden="true">↗</span></button></div></article>
+    </div>
+    <article class="panel prefix-card reveal"><svg class="feature-icon mint" aria-hidden="true"><use href="#icon-tag"/></svg><div><h3>Уникальный префикс</h3><p>Покупается навсегда. Меняй текст и цвет в любой момент — отправь новый вариант в <a href="https://t.me/xtixxo" target="_blank" rel="noopener noreferrer">@xtixxo</a>.</p></div><div class="case-actions"><strong class="price">100 ₽</strong><button type="button" class="button primary" data-buy data-price="100" data-prefix>Купить</button></div></article>
+    <p class="section-note">Оплата, выдача ключей и настройка префикса проходят вручную через <a href="https://t.me/xtixxo" target="_blank" rel="noopener noreferrer">@xtixxo</a>.</p>
+  </section>
+
+  <section id="gaidy" class="section wrap" aria-labelledby="guide-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Для новичков</p><h2 id="guide-title">Первые шаги в БМ</h2></div>
+    <div class="guide-grid">
+      <article class="panel content-card reveal"><h3>Со спавна в выживание</h3><ol><li><a href="#kak-zayti">Подключись к серверу</a> через Java или Bedrock.</li><li>На спавне прочитай голограммы «Добро пожаловать», «Команды», «Прогресс» и «Правила».</li><li>Введи <code>/start</code> для подсказок, <code>/rules</code> для правил и <code>/rtp</code>, чтобы уйти в случайное место.</li><li>Сохрани точку дома через <code>/sethome</code>. Для возврата используй <code>/home</code>.</li><li>Спрячь базу и заводи союзников. Гриф разрешён.</li></ol></article>
+      <article class="panel content-card reveal"><h3>Механики сервера</h3><ul><li>Гриф и PvP разрешены в рамках правил. От читов защищает GrimAC.</li><li>Лови аирдропы и открывай кейсы. Один ключ — одно открытие.</li><li>Забирай ежедневные награды и проходи цели недели в сезонах.</li><li>Прокачивай AuraSkills. Бутыли опыта помогают развивать навыки.</li><li>Обменивайся ресурсами через InTrade. Денежной валюты нет.</li><li>Timber валит дерево, когда срубаешь одно бревно. AskAI отвечает на вопросы через <code>/ai</code>.</li><li>Java и Bedrock играют вместе через Geyser + Floodgate. На Java доступен <a href="#voice">голосовой чат</a>.</li></ul></article>
+    </div>
+    <div class="panel content-card commands reveal"><h3>Команды</h3><p>Нажми команду, чтобы скопировать её.</p><dl>
+      <div><dt><button data-copy="/start" type="button">/start</button></dt><dd>Помощь новичку</dd></div><div><dt><button data-copy="/rules" type="button">/rules</button></dt><dd>Правила</dd></div><div><dt><button data-copy="/pravila" type="button">/pravila</button></dt><dd>Полный список правил</dd></div><div><dt><button data-copy="/rtp" type="button">/rtp</button></dt><dd>Телепорт в случайное место</dd></div><div><dt><button data-copy="/sethome" type="button">/sethome</button> <button data-copy="/home" type="button">/home</button></dt><dd>Сохранить точку дома и вернуться</dd></div><div><dt><button data-copy="/tpa " type="button">/tpa &lt;ник&gt;</button></dt><dd>Телепорт к игроку</dd></div><div><dt><button data-copy="/ai" type="button">/ai</button></dt><dd>Спросить нейросеть об игре</dd></div><div><dt><button data-copy="/report" type="button">/report</button></dt><dd>Пожаловаться на игрока админу</dd></div><div><dt><button data-copy="/reward" type="button">/reward</button></dt><dd>Ежедневная награда</dd></div><div><dt><button data-copy="/goals" type="button">/goals</button></dt><dd>Цели недели</dd></div><div><dt><button data-copy="/claim " type="button">/claim 1..4</button></dt><dd>Забрать приз. Подставь номер от 1 до 4.</dd></div><div><dt><button data-copy="/skills" type="button">/skills</button></dt><dd>Навыки AuraSkills</dd></div><div><dt><button data-copy="/cc" type="button">/cc</button></dt><dd>Открыть меню кейсов</dd></div>
+    </dl></div>
+  </section>
+
+  <section id="voice" class="section wrap" aria-labelledby="voice-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Для Java Edition</p><h2 id="voice-title">Голосовой чат</h2><p>Говори с игроками поблизости прямо в игре через Simple Voice Chat.</p></div>
+    <div class="panel content-card voice-card reveal"><div><h3>Установка Simple Voice Chat</h3><ol><li>Выбери версию мода под свою версию Minecraft Java и совместимый загрузчик модов.</li><li>Положи файл мода в папку <code>mods</code> и запусти профиль с загрузчиком.</li><li>Зайди на сервер и проверь микрофон и клавиши в настройках голосового чата.</li></ol></div><div class="endpoint"><span>ПОРТ ГОЛОСОВОГО ЧАТА</span><strong class="price">25726 <small>UDP</small></strong><p>Для разговора нужен микрофон и установленный мод.</p></div></div>
+  </section>
+
+  <section id="faq" class="section wrap" aria-labelledby="faq-title">
+    <div class="section-heading reveal"><p class="eyebrow"><span class="square"></span> Подсказки</p><h2 id="faq-title">Частые вопросы</h2></div>
+    <div class="faq reveal">
+      <details><summary>Нужна ли лицензия Minecraft?</summary><p>Нет. Сервер работает в режиме <code>online-mode=false</code>.</p></details>
+      <details><summary>Какие версии поддерживаются?</summary><p>Java 1.16.5+ через ViaVersion, ViaBackwards и ViaRewind. Bedrock 1.21.x через Geyser, порт 25703.</p></details>
+      <details><summary>Можно ли играть с телефона?</summary><p>Да, через Bedrock. Адрес <code>bezymnie.gomc.fun</code>, порт <code>25703</code>.</p></details>
+      <details><summary>Что такое гриф?</summary><p>Разрушение или обкрадывание построек других игроков. На БМ это часть игры.</p></details>
+      <details><summary>Забанят ли за читы?</summary><p>Да, GrimAC банит без предупреждения.</p></details>
+      <details><summary>Как купить кейс или префикс?</summary><p>Нажми «Купить», введи ник и открой чат <a href="https://t.me/xtixxo" target="_blank" rel="noopener noreferrer">@xtixxo</a> с готовым сообщением.</p></details>
+      <details><summary>Как получить ключ кейса?</summary><p>Ключ выдаётся после покупки. Открой кейс командой <code>/cc</code> или нажми правой кнопкой по кейсу на спавне.</p></details>
+      <details><summary>Как сменить префикс?</summary><p>Напиши в <a href="https://t.me/xtixxo" target="_blank" rel="noopener noreferrer">@xtixxo</a> новый текст и цвет.</p></details>
+      <details><summary>Как поставить голосовой чат?</summary><p>Установи Simple Voice Chat для своей версии Java. Серверный порт <code>25726</code> (UDP).</p></details>
+      <details><summary>Как начать выживание?</summary><p>После появления на спавне введи <code>/rtp</code>.</p></details>
+      <details><summary>Есть ли экономика?</summary><p>Денежной валюты нет. Прогресс строится на ресурсах, наградах и кейсах.</p></details>
+    </div>
+  </section>
+
+  <section id="kontakty" class="section wrap" aria-labelledby="contacts-title">
+    <div class="panel contact-card reveal"><div><p class="eyebrow"><span class="square"></span> Telegram</p><h2 id="contacts-title">На связи</h2><p>Все новости, анонсы и покупки — в Telegram.</p></div><div class="contact-links"><a class="button primary" href="https://t.me/bm_news24" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-telegram"/></svg>Новости · @bm_news24</a><a class="button" href="https://t.me/xtixxo" target="_blank" rel="noopener noreferrer">Покупки · @xtixxo <span aria-hidden="true">↗</span></a></div></div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><a class="brand" href="#glavnaya"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Безумные<br>Майнкрафтеры</span></a><p>Java + Bedrock · Minecraft SMP</p><a href="#glavnaya">Наверх ↑</a></div></footer>
+
+<dialog id="purchase" aria-labelledby="purchase-title">
+  <div class="dialog-body"><button type="button" class="icon-button close" data-close aria-label="Закрыть заказ">×</button><p class="eyebrow"><span class="square"></span> Заказ в Telegram</p><h2 id="purchase-title">Оформить заказ</h2><p class="order-product"><strong id="product-name"></strong><strong class="price" id="product-price"></strong></p>
+    <form id="order-form"><label for="nickname">Ник в игре</label><input id="nickname" name="nickname" autocomplete="off" autocapitalize="none" spellcheck="false" required minlength="3" maxlength="16" pattern="[A-Za-z0-9_]{3,16}" aria-describedby="nick-help" autofocus><small id="nick-help">3–16 символов: латиница, цифры и подчёркивание.</small><fieldset id="prefix-fields" hidden disabled><legend>Настройка префикса</legend><label for="prefix-text">Текст префикса</label><input id="prefix-text" name="prefix" maxlength="16" required><label for="prefix-color">Цвет</label><input type="color" id="prefix-color" name="color" value="#8bd950"></fieldset><p>Оплата и выдача вручную через @xtixxo.</p><button class="button primary" type="submit"><svg aria-hidden="true"><use href="#icon-telegram"/></svg>Оформить в Telegram</button></form>
+  </div>
+</dialog>
+<dialog id="preview" aria-labelledby="preview-title">
+  <div class="dialog-body"><button type="button" class="icon-button close" data-close aria-label="Закрыть превью">×</button><p class="eyebrow"><span class="square"></span> Превью выпадения</p><h2 id="preview-title"></h2><p>Демонстрация призов. Кейс открывается в игре.</p><div class="reel" aria-hidden="true"><div class="reel-track"></div></div><p id="preview-result" role="status"></p><button class="button primary" type="button" id="spin">Крутить ленту</button></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>

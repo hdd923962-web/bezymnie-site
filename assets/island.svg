@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" shape-rendering="crispEdges">
+<defs><pattern id="soil" width="31" height="23" patternUnits="userSpaceOnUse"><path fill="#59351f" d="M0 0h31v23H0z"/><path fill="#79482a" d="M3 2h8v4H3zm15 11h11v4H18z"/><path fill="#40271d" d="M10 17h6v4h-6zM23 3h6v4h-6z"/></pattern></defs>
+<!-- Floating grass island -->
+<path fill="#111b14" d="M180 75l133 65v38l-47 24v15l-47 24h-21v12h-36v-12h-24l-46-23v-16l-45-23v-39z"/>
+<path fill="url(#soil)" d="M54 145l126 56v44h-15v-12h-23l-43-21v-17l-45-22z"/>
+<path fill="#3b2921" d="M180 201l126-56v29l-47 23v16l-43 20h-24v12h-12z"/>
+<path fill="#63402a" d="M195 211l22-10v6l-22 10zm50-17l14-7v6l-14 7zm-24 28l14-7v6l-14 7zm50-47l24-11v6l-24 11z"/>
+<path fill="#71bc43" d="M54 143l126-61 126 61-126 61z"/>
+<path fill="#4b8b34" d="M54 143l126 61v14l-17-8v-5l-34-16v5l-13-6v-5l-30-14v4l-15-7v-5l-17-8z"/>
+<path fill="#326c31" d="M180 204l126-61v11l-24 12v5l-11 5v-5l-30 15v5l-15 7v-5l-30 15v5l-16 8z"/>
+<path fill="#9cdb5b" d="M76 142l37-18 21 10-37 18zm131-46l27 13-20 10-28-14zm39 46l26-13 23 11-26 13zm-94 38l24-12 22 10-24 12z"/>
+<path fill="#579b36" d="M99 159l35-17 23 11-35 17zm107 13l33-16 18 9-33 16z"/>
+<!-- Tree -->
+<path fill="#432a1d" d="M123 87h24v49l-12 6-12-6z"/><path fill="#845334" d="M123 94h12v48l-12-6z"/><path fill="#ab7543" d="M126 103h4v24h-4z"/>
+<path fill="#1b492a" d="M123 31h26v8h15v9h12v37h-13v11h-51v-8h-14V57h10V42h15z"/>
+<path fill="#3e8c37" d="M123 31h26v8h15v9h12v22h-14v12h-50v-8H98V57h10V42h15z"/>
+<path fill="#68b744" d="M123 31h26v8h15v9h12v9h-26v10h-40v-9H98v-1h10V42h15z"/>
+<path fill="#95d65b" d="M125 36h18v6h-18zm-14 13h16v6h-16zm33-3h13v6h-13z"/>
+<!-- Treasure chest -->
+<path fill="#302018" d="M167 140l43-20 45 21v35l-43 22-45-22z"/>
+<path fill="#9b5a2c" d="M172 146l40 19v27l-40-19z"/><path fill="#684021" d="M212 165l38-19v27l-38 19z"/>
+<path fill="#edab4f" d="M172 141l38-17 40 17-38 19z"/><path fill="#ffd37b" d="M181 141l29-13 30 13-29 14z"/>
+<path fill="#e3a34b" d="M174 151l5 2v22l-5-2zm29 14l5 2v22l-5-2zm39-12l5-2v22l-5 2z"/><path fill="#f8de88" d="M187 155l10 5v10l-10-5z"/><path fill="#67401f" d="M191 160l3 1v4l-3-1z"/>
+<!-- Sword -->
+<path fill="#12251e" d="M267 39h21v22h-8v10h-9v9h-9v9h-9v9h-9v15h-13v9h-17v-17h8V92h-12V77h17v8h8v-9h9v-9h9v-9h8V48h6z"/>
+<path fill="#75e6ba" d="M270 44h13v13h-8v10h-9v9h-9v9h-9v10h-13v-7h5v-8h9v-9h9V62h8V51h4z"/><path fill="#d1ffe0" d="M275 44h8v8h-8zm-5 10h7v7h-7zm-9 9h7v7h-7zm-9 9h7v7h-7zm-9 9h7v7h-7z"/>
+<path fill="#448c85" d="M215 81h10v9h10v8h13v10h-12v-6h-9v-8h-12z"/><path fill="#be864a" d="M226 101h8v7h-7v8h-9v-8h8z"/>
+</svg>
